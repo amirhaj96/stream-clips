@@ -32,6 +32,16 @@ A short log of each architectural decision and why. Newest at the bottom.
 **Why:** platforms change their sites often, and yt-dlp ships fixes within days. A pinned old version is the most likely cause of a sudden failure.
 **Trade-off:** a new release could in theory break something. The source test will show it straight away.
 
+## 8. Audio is stored as mono 16 kHz Opus at 24 kbps (9 Dec 2026)
+
+**Why:** speech-to-text models listen at 16 kHz mono, so nothing useful is lost. A three-hour stream comes to about 27 MB instead of several hundred, which keeps the number of chunks low under Groq's 25 MB per file limit.
+**Trade-off:** not good enough for clips people will hear. Clips will be cut from a fresh, higher-quality download of just the seconds needed.
+
+## 9. Several platforms share one yt-dlp helper (9 Dec 2026)
+
+**Why:** Twitch and YouTube are both reachable through yt-dlp, so the common download code lives in one place (`pipeline/sources/_ytdlp.py`) and each adapter only states what is different: where the list of streams is, and which audio version to ask for.
+**Trade-off:** a platform that yt-dlp cannot handle needs its own code inside its adapter. The interface stays the same either way.
+
 ## 7. The source test reuses the real adapter and uploads nothing (9 Dec 2026)
 
 **Why:** what passes the test is exactly what the pipeline will run. Audio is deleted when the run ends, so the public logs only show titles, sizes and timings.

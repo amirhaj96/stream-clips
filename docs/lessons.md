@@ -23,6 +23,9 @@ Takeaways for the AI-engineering learning path, organised by topic. Each one is 
 - **Use a control.** Run the same test on a machine you know works (the Mac). If it passes there and fails in the cloud, the cause is the network, not the code.
 - **Climb in rungs.** List, then a 10-minute sample, then the full file. The first rung that fails tells you where the problem is.
 
+- **Measure, do not assume.** A 10-minute sample from YouTube took five minutes, while the full 82-minute file took 45 seconds. Asking for a slice forces a slow path. On YouTube it is quicker to take the whole file and cut it afterwards.
+- **Read the real cause, not the first error.** "ffmpeg is not installed" appeared when ffmpeg was installed. The download tool was looking for it under a different name. An error tells you where it stopped, not always why.
+
 ## Working in public
 
 - **A public repo publishes more than code.** Logs, docs, commit names and email addresses are all visible. Decide what stays out before the first push, not after.
