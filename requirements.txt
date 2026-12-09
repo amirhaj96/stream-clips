@@ -1,3 +1,5 @@
 # Left unpinned on purpose: platforms change often and yt-dlp must stay current.
 yt-dlp
 PyYAML
+# Up-to-date security certificates, so secure connections work on every machine.
+certifi
