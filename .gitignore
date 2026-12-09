@@ -1,0 +1,27 @@
+# Working files: audio, transcripts, clips, test results. Never in the repo.
+data/
+*.mp3
+*.mp4
+*.m4a
+*.ogg
+*.opus
+*.wav
+*.flac
+*.ts
+*.webm
+*.mkv
+
+# Secrets and private notes
+.env
+.env.*
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store

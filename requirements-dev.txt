@@ -1,0 +1,3 @@
+# Only for the Mac. GitHub's machines install ffmpeg themselves.
+imageio-ffmpeg
+pytest

@@ -1,0 +1,3 @@
+# Left unpinned on purpose: platforms change often and yt-dlp must stay current.
+yt-dlp
+PyYAML

@@ -1,0 +1,6 @@
+# One line per source. To add a streamer, add a line here. Nothing else changes.
+# A streamer on two platforms gets two lines with the same name.
+# Platforms with an adapter so far are listed in docs/status.md.
+sources:
+  - {name: threadguy, platform: twitch, url: "https://www.twitch.tv/threadguy"}
+  - {name: threadguy, platform: youtube, url: "https://www.youtube.com/@notthreadguy"}
